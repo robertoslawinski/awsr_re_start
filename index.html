@@ -1,1 +1,130 @@
-Hello world!  
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="AWS learning repository: notes, labs, and resources." />
+  <title>AWS Repo · Learning & Labs</title>
+  <style>
+    :root{
+      --bg:#0b1117; --card:#0f1722; --text:#e6edf3; --muted:#9fb0c3; --accent:#ffb44c; --link:#7cd1ff;
+      --light-bg:#ffffff; --light-card:#f6f8fa; --light-text:#0b1117; --light-muted:#57606a; --light-link:#0969da; --light-accent:#915eff;
+    }
+    @media (prefers-color-scheme: light){
+      :root{ --bg:var(--light-bg); --card:var(--light-card); --text:var(--light-text);
+             --muted:var(--light-muted); --link:var(--light-link); --accent:var(--light-accent); }
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Inter,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+    a{color:var(--link);text-decoration:none}
+    a:hover{text-decoration:underline}
+    header{padding:3rem 1rem;background:linear-gradient(135deg,var(--card),transparent 70%)}
+    .container{max-width:980px;margin:0 auto;padding:0 1rem}
+    .hero{display:grid;gap:0.5rem}
+    .hero h1{margin:0;font-size:clamp(1.8rem,3vw,2.4rem)}
+    .hero p{margin:0;color:var(--muted)}
+    .badges{margin-top:0.75rem;display:flex;gap:.5rem;flex-wrap:wrap}
+    .badge{font-size:.8rem;padding:.25rem .5rem;border:1px solid #2d3a4a;border-radius:999px;color:var(--muted);background:transparent}
+    main{padding:2rem 0;display:grid;gap:1.5rem}
+    .card{background:var(--card);border:1px solid rgba(255,255,255,.06);border-radius:12px;padding:1rem}
+    .card h2{margin:.2rem 0 0.5rem;font-size:1.1rem}
+    ul{margin:.25rem 0 .75rem 1.1rem}
+    code,kbd{background:rgba(127,127,127,.12);padding:.15rem .35rem;border-radius:6px}
+    footer{padding:2rem 1rem;border-top:1px solid rgba(255,255,255,.06);color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+    .cta{display:inline-block;margin-top:.5rem;background:var(--accent);color:#000;padding:.55rem .9rem;border-radius:10px;font-weight:600}
+    .cta:hover{filter:brightness(0.95);text-decoration:none}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container hero" role="banner">
+      <h1>Amazon Web Services · Learning & Labs</h1>
+      <p>Notes, hands-on exercises, and study materials for AWS (re/Start & Cloud Practitioner).</p>
+      <div class="badges" aria-label="badges">
+        <span class="badge">AWS re/Start</span>
+        <span class="badge">Cloud Practitioner (CLF-C02)</span>
+        <span class="badge">Linux · Networking · Python</span>
+      </div>
+      <a class="cta" href="README.md">View README</a>
+    </div>
+  </header>
+
+  <main class="container" id="content">
+    <section class="grid" aria-label="sections">
+      <article class="card">
+        <h2>Overview</h2>
+        <p>This repository tracks my AWS learning journey: cloud fundamentals, IAM, EC2, VPC, S3, databases, monitoring, and cost management. It includes concise notes and reproducible labs.</p>
+        <ul>
+          <li>Goal: <strong>Pass AWS Certified Cloud Practitioner</strong></li>
+          <li>Style: short notes + runnable labs</li>
+          <li>Scope: beginner → associate-ready</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>Directory Layout</h2>
+        <ul>
+          <li><code>/labs</code> – step-by-step lab guides</li>
+          <li><code>/notes</code> – topic summaries (IAM, EC2, VPC, S3…)</li>
+          <li><code>/python</code> – small automation scripts</li>
+          <li><code>/assets</code> – diagrams & screenshots</li>
+        </ul>
+        <p>Clone and explore: <code>git clone https://github.com/&lt;your-user&gt;/aws_re_start.git</code></p>
+      </article>
+
+      <article class="card">
+        <h2>Quick Links</h2>
+        <ul>
+          <li><a href="https://explore.skillbuilder.aws/learn/course/134/aws-cloud-practitioner-essentials" target="_blank" rel="noopener">AWS Cloud Practitioner Essentials</a></li>
+          <li><a href="https://docs.aws.amazon.com/" target="_blank" rel="noopener">AWS Documentation</a></li>
+          <li><a href="https://aws.amazon.com/architecture/well-architected/" target="_blank" rel="noopener">Well-Architected Framework</a></li>
+          <li><a href="https://aws.amazon.com/console/" target="_blank" rel="noopener">AWS Console</a></li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>How to Use</h2>
+        <ol>
+          <li>Read the note for a topic (e.g., <code>notes/vpc.md</code>).</li>
+          <li>Run the matching lab under <code>labs/</code>.</li>
+          <li>Record findings and clean up resources.</li>
+        </ol>
+        <p>Tip: keep costs low by deleting unused resources after each lab.</p>
+      </article>
+
+      <article class="card">
+        <h2>Progress Tracker</h2>
+        <ul>
+          <li>[ ] Cloud Fundamentals</li>
+          <li>[ ] IAM Basics</li>
+          <li>[ ] EC2 &amp; Key Pairs</li>
+          <li>[ ] VPC, Subnets, Routing, SGs</li>
+          <li>[ ] S3 &amp; Lifecycle</li>
+          <li>[ ] Pricing &amp; Budgets</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>License & Contact</h2>
+        <p>MIT License. Created by <strong>Your Name</strong> — based in Braga, PT.</p>
+        <p>
+          GitHub: <a href="https://github.com/your-user">your-user</a> ·
+          LinkedIn: <a href="https://www.linkedin.com/in/your-link">your-link</a>
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <div class="container">
+      <p>© <span id="y"></span> AWS Learning Repo. Not affiliated with Amazon Web Services.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
