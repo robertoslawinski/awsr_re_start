@@ -14,6 +14,16 @@
 
 ---
 
+## 🌐 Live Page
+
+You can access the deployed GitHub Pages version of this project here:
+
+🔗 [https://robertoslawinski.github.io/awsr_re_start/](https://robertoslawinski.github.io/awsr_re_start/)
+
+> ⚠️ If the page doesn’t load right away, give it a minute — GitHub Pages may take a little time to publish on first deployment.
+
+---
+
 ## 🧩 Modules and Topics
 
 | Module | Main Topic                                              |
@@ -34,4 +44,5 @@
 ---
 
 ## 📁 Repository Structure
+
 
